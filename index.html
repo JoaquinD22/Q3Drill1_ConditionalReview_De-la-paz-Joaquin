@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <title>Drill 1</title>
+    <style>
+        body{
+            align-items: center;
+            text-align: center;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: rgb(9, 42, 114);
+            color: rgb(255, 255, 255);
+            display: flex;
+            justify-content: center; 
+        }
+            h2{
+            background-color: rgb(18, 69, 110);
+            border-radius: 20px;
+            font-weight: bolder;
+        }
+            p{
+            background-color: rgb(9, 42, 114);
+            border-radius: 5px;
+        }
+            .container{
+            background-color: rgb(18, 69, 110);
+            border-radius: 5px;
+            border-color: black;
+        }
+
+    </style>
+</head>
+<body>
+<div class="container mt-5 col-3">
+        <br>
+        <br>
+    <h2>Simple Ado Calculator</h2>
+        <br>
+        <br>
+        <br>
+    <p>Score 1:</p>
+    <input id="score1" type="text">
+        <br>
+        <br>
+
+    <p>Score 2:</p>
+    <input id="score2" type="text">
+        <br>
+        <br>
+
+    <p>Score 3:</p>
+    <input id="score3" type="text">
+        <br>
+        <br>
+
+    <p>Score 4:</p>
+    <input id="score4" type="text">
+        <br>
+        <br>
+
+    <button py-click="compute_average" class="btn btn-primary">Compute</button>
+        <br>
+        <br>
+
+    <p>Average: <span id="average"></span></p>
+        <br>
+        <br>
+    <p><span id="result"></span></p>
+
+</div>
+<script type="py" src="main.py">
+
+</script>
+
+</body>
+</html>
